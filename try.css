@@ -1,0 +1,440 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+html,body{
+width: 100%;
+/* height: 100%; */
+}
+.sab{
+
+    height: 100%;
+}
+.ano{
+height:100vh;
+  /* position: sticky; 
+ top: 0%;   */
+border-radius: 30px;
+}
+#tum{
+/* background: repeating-radial-gradient( rgb(250, 24, 62),pink , white, blue); */
+top: 0;
+text-align: center;
+font-size: 30px;
+background-color: antiquewhite;
+}
+
+
+.biya{
+
+display: flex;
+gap: 10px;
+}
+.text{
+width: 20%;
+color:black;
+font-size: 20px;
+font-weight: 500;
+text-transform: capitalize;
+}
+#li{
+    position: absolute;
+    top: 19%;
+    width: 20%;
+left: 17%;
+}
+#lo{
+
+   position: absolute;
+    top: 60%;
+width: 20%;
+left: 17%;
+}
+#le{
+
+   position: absolute;
+   top: 18%;
+    left: 65%;
+width: 20%;
+}
+#la{
+
+   position: absolute;
+   top: 67%;
+    left: 65%;
+width: 20%;
+
+}
+/* #sorry{
+border-radius: 2px;
+background-color: blue;
+} */
+#yes{
+position: absolute;
+top: 35%;
+left: 24%;
+max-width: 80px;
+border-radius: 2px;
+background-color: white;
+}
+#no{
+/* width: 60px; */
+position: absolute;
+top: 75%;
+left: 25%;
+border-radius: 2px;
+background-color:white;
+/* border: none; */
+font-weight: bold;
+/* font-size: 13px; */
+}
+#why{
+
+position: absolute;
+top: 33%;
+left: 73%;
+border-radius: 2px;
+background-color: white;
+
+}
+#what{
+
+position: absolute;
+
+top: 83%;
+left: 73%;
+border-radius: 2px;
+background-color: white;
+}
+#life{
+width: 200px;
+height: 200px;
+background-color: black;
+border-radius: 34px;
+ background-image: url(https://images.unsplash.com/photo-1604053569581-5e485e78a074?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Zm9vZCUyMHBpY3R1cmUlMjBsaWtlJTIwZG9zaGElMjBtYWdnaWUlMjBub29kZWxzfGVufDB8fDB8fHww); 
+background-size: cover;
+background-position:center;
+box-shadow: 1px 1px 12px 15px;
+margin-top: 4%;
+}
+/* #life:hover{
+ transform:translateY(-50%);
+background-image: url(https://plus.unsplash.com/premium_photo-1663126827264-409d695e0be7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8anVpY2V8ZW58MHx8MHx8fDA%3D);
+} */
+#hai{
+width: 200px;
+height: 200px;
+background-color:pink;
+border-radius: 34px;
+ background-image: url(https://plus.unsplash.com/premium_photo-1664391811784-53a136d9ab16?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Zm9vZCUyMHBpY3R1cmUlMjBsaWtlJTIwZG9zaGElMjBtYWdnaWUlMjBub29kZWxzfGVufDB8fDB8fHww); 
+background-size: cover;
+background-position:center;
+position: absolute;
+top:67%;
+right: 0%;
+box-shadow: 1px 1px 12px 15px;
+}
+/* #hai:hover{
+ transform:translateY(-50%);
+background-image: url(https://images.unsplash.com/photo-1497534446932-c925b458314e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGp1aWNlfGVufDB8fDB8fHww);
+
+
+} */
+#maze{
+width: 200px;
+height: 200px;
+background-color: blue;
+border-radius: 34px;
+ background-image: url(https://images.unsplash.com/photo-1740993385226-05c49e3dbc70?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Zm9vZCUyMHBpY3R1cmUlMjBsaWtlJTIwZG9zaGElMjBtYWdnaWUlMjBub29kZWxzfGVufDB8fDB8fHww);  
+background-size: cover;
+background-position:center;
+position: absolute;
+top: 50%;
+box-shadow: 1px 1px 12px 15px;
+margin-top: 5%;
+}
+/* #maze:hover{
+
+   background-image: url(https://plus.unsplash.com/premium_photo-1675667381451-be2fc08a122e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGp1aWNlfGVufDB8fDB8fHww); 
+    transform:translateY(-50%);
+
+} */
+#karo{
+width: 200px;
+height: 200px;
+background-color: greenyellow;
+border-radius:34px ;
+ background-image: url(https://images.unsplash.com/photo-1594190492385-514b581f23e8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGZvb2QlMjBwaWN0dXJlJTIwbGlrZSUyMGRvc2hhJTIwbWFnZ2llJTIwbm9vZGVsc3xlbnwwfHwwfHx8MA%3D%3D); 
+background-size: cover;
+background-position:center;
+position: absolute;
+top: 20%;
+right: 0%;
+box-shadow: 1px 1px 12px 15px;
+
+}
+/* #karo :hover{
+background-image: url(https://plus.unsplash.com/premium_photo-1667543228378-ec4478ab2845?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8anVpY2V8ZW58MHx8MHx8fDA%3D);
+transform: translateY(-50%);
+} */
+
+#haa{
+/* background: repeating-radial-gradient(yellow, rgb(247, 90, 116),white); */
+top: 10%;
+text-align: center;
+font-size: 30px;
+background-color: lightcyan;
+}
+/* .left{ */
+/* width: 200px; */
+/* height: 200px; */
+/* background-color: blue; */
+
+
+.left{
+position: absolute;
+
+top: 100%;
+/* gap: 20px; */
+
+}
+.right{
+position: absolute;
+top:105%;
+left:84%;
+/* gap: 20px; */
+}
+
+
+
+#bua{
+width:200px;
+height: 200px;
+background-color: blueviolet;
+margin-bottom:20%;
+border-radius: 20px;
+background-image: url(https://plus.unsplash.com/premium_photo-1764513236356-666a5a93af55?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y2xvdGglMjBjb2xlZWN0aW9uJTIwbGlrZSUyMGdpbmNlJTIwd2hvJTIwaGFuZ3MlMjBpbiUyMGhhbmdlcnMlMjBhbmQlMjBhbHNvJTIwbGlrZSUyMHNpcnQlMjBwYWludHxlbnwwfHwwfHx8MA%3D%3D);
+background-size: cover;
+background-position: center;
+box-shadow: 1px 1px 12px 15px;
+margin-top: 50px;
+}
+#sua{
+width:200px;
+height: 200px;
+background-color: red;
+border-radius:20px;
+margin-top: 49%;
+background-image: url(https://images.unsplash.com/photo-1687405182302-f1b28707c854?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGNsb3RoJTIwY29sZWVjdGlvbiUyMGxpa2UlMjBnaW5jZSUyMHdobyUyMGhhbmdzJTIwaW4lMjBoYW5nZXJzJTIwYW5kJTIwYWxzbyUyMGxpa2UlMjBzaXJ0JTIwcGFpbnR8ZW58MHx8MHx8fDA%3D);
+background-size: cover;
+background-position:center;
+box-shadow: 1px 1px 12px 15px;
+}
+#nua{
+width:200px;
+height: 200px;
+background-color: black;
+/* margin-bottom: 50px; */
+border-radius: 20px;
+background-image: url(https://images.unsplash.com/photo-1465199549974-7d82de6e2830?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGNsb3RoJTIwY29sZWVjdGlvbiUyMGxpa2UlMjBnaW5jZSUyMHdobyUyMGhhbmdzJTIwaW4lMjBoYW5nZXJzJTIwYW5kJTIwYWxzbyUyMGxpa2UlMjBzaXJ0JTIwcGFpbnR8ZW58MHx8MHx8fDA%3D);
+background-size: cover;
+background-position: center;
+box-shadow: 1px 1px 12px 15px;
+margin-top: 50px;
+}
+#gua{
+
+width:200px;
+height: 200px;
+background-color: rgb(211, 42, 70);
+margin-top:100px;
+border-radius: 20px;
+background-image: url(https://plus.unsplash.com/premium_photo-1730899204984-d78e897240e0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8Y2xvdGglMjBjb2xlZWN0aW9uJTIwbGlrZSUyMGdpbmNlJTIwd2hvJTIwaGFuZ3MlMjBpbiUyMGhhbmdlcnMlMjBhbmQlMjBhbHNvJTIwbGlrZSUyMHNpcnQlMjBwYWludHxlbnwwfHwwfHx8MA%3D%3D);
+background-size: cover;
+background-position: center;
+box-shadow: 1px 1px 12px 15px;
+}
+#pub{
+position: absolute;
+top: 8%;
+margin-left: 34%;
+width: 40%;
+}
+/* .left #pal{
+position: absolute;
+top: 78%;
+margin-left: 34%;
+width: 40%;
+
+} */
+/* h3{
+
+position: absolute;
+} */
+#aa{
+position: absolute;
+top: 112%;
+width: 20%;
+left: 17%;
+text-transform: capitalize;
+color:black;
+font-size: 20px;
+font-weight: 500;
+}
+#aaa{
+position: absolute;
+top: 113%;
+width: 20%;
+left: 62%;
+text-transform: capitalize;
+color:black;
+font-size: 20px;
+font-weight: 500;
+}
+#aaaa{
+position: absolute;
+top: 158%;
+width: 20%;
+left: 17%;
+text-transform: capitalize;
+color:black;
+font-size: 20px;
+font-weight: 500;
+}
+#aaaaaa{
+position: absolute;
+top: 159%;
+left: 62%;
+width: 20%;
+text-transform: capitalize;
+color:black;
+font-size: 20px;
+font-weight: 500;
+}
+#such{
+background: repeating-radial-gradient(rgb(238, 84, 84),skyblue,rgb(243, 177, 177));
+top: 20%;
+text-align: center;
+font-size: 30px;
+}
+#mee{
+background: repeating-radial-gradient(green,blue,purple);
+top: 30%;
+position: relative;
+text-align: center;
+font-size: 30px;
+}
+.try{
+
+object-fit: cover;
+width: 20%;
+ height: 20%;
+border-radius: 40px;
+}
+#try2{
+position: absolute;
+top: 210%;
+border-radius: 40px;
+box-shadow: 1px 1px 12px 13px;
+margin-left: -9%;
+}
+#try3{
+position: absolute;
+top: 260%;
+left:67%;
+border-radius:40px;
+box-shadow: 1px 1px 12px 13px;
+}
+/* h1{
+margin-top: 30px50%;
+
+} */
+ #sapna{
+margin-top: 8%;
+
+font-size: 28px;
+width: 32%;
+ }
+ span{
+color: red;
+font-size:40px;
+
+ }
+#swara{
+margin-left: 60%;
+/* margin-bottom: 60%; */
+position: absolute;
+top:220%;
+/* left: 60%; */
+left: 7%;
+width: 32;
+font-size: 28px;
+}
+.lq button{
+width: 10%;
+font-size: 20px;
+padding: 4px;
+background-color: blue;
+
+}
+.lq #so{
+/* margin-top: 10%; yha par kisi ek ko karne par dono par ho rha hai kyu */
+position: absolute;
+top: 280%;
+border-radius: 50px;
+left: 9%;
+}
+#to{
+position: absolute;
+top: 245%;
+left: 78%;
+border-radius: 50px;
+}
+img{
+width: 100%;
+height: 100%;
+border-radius: 32px;
+
+}
+.shiva{
+
+width:100%;
+height: 100%;
+/* height:100%; yaha par ab 100% height nhi le rha hai kyu  */
+ /* background-color: brown;  */
+position: absolute;
+top: 300%;
+}
+.shiva h1 {
+/* vedio aur h1 sath sat kyu le rha jab ki mai shirf h1 ko arget kar rhi hu */
+/* also isme ham  h1 ko good  naam ki id de di hai pa ye ho nhi rha hai balki dusre h1 se connect hai ek ko badhane par dushara h1 bhi chal rha hai */
+margin-top: 8%;
+border-radius: 45px;
+font-size: 30px;
+margin-left: 20px;
+}
+video{
+margin: 40px;
+border-radius: 40px;
+box-shadow: 0px 0px 12px 14px;
+}
+
+.blur{
+width:100%;
+height:100%;
+
+backdrop-filter:blur(50px);
+
+}
+.black{
+width: 100%;
+height: 100%;
+background-color: brown;
+}
+.shiva #good{
+margin-top: 34px;
+font-size: 70px;
+text-transform: capitalize;
+}
